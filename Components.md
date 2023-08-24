@@ -1,6 +1,6 @@
 # The component architecture
 
-One of the main boosted-html purposes is to bring a modern component system to basic html. To achieve this it uses two custom tags; the `<read>` tag and the `replace` tag.
+One of the main boosted-html purposes is to bring a modern component system to basic html. To achieve this it uses two custom tags; the `<read>` tag and the `<replace>` tag.
 
 ## The read tag
 
