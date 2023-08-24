@@ -10,7 +10,7 @@ Just include the boostedhtml.js file with a script tag:
 
 ## Getting started
 
-To get started, check the [wiki](https://github.com/andrealicheri/boosted-html/wiki/Getting-started).
+To get started, check the [wiki](https://github.com/andrealicheri/boosted-html/wiki/Home).
 
 ## The philosophy
 
