@@ -8,7 +8,7 @@ The read tag replaces its inner HTML with the one of the element that has as an 
 
 E.G.: The following code...
 
-    <p id="test">Veeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeery loooooooooooooong teeeeeeeeeeeeeeeeeeeeext</p>
+    <template id="test">Veeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeery loooooooooooooong teeeeeeeeeeeeeeeeeeeeext</template>
     <read target="test"></read>
 
 ...will render as:
