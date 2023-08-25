@@ -1,4 +1,4 @@
-# Including HTML
+
 
 You might want to incapsulate different templates in a different html document, so that's when the `<include>` tags comes in. Let's say we have a document that has as path `/test.html` that contains:
 
