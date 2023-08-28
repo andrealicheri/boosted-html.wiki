@@ -31,6 +31,18 @@ E.G.: The following code ...
     <template id="test">Hello, <slot></template>
     <read target="test">Hello, Andrea</read>
 
+### The component attribute
+
+For a modern and more syntetic syntax you can add to an element the "component" tag to interpret the tagname as an ID for a read target attribute. 
+
+E.G.: The following code ...
+
+    <test component />
+
+...will render:
+
+    <read target="test"></read>
+
 ## The replace tag
 
 The read tag makes reusing pieces of HTML very easy, however, you still can't pass arguments to the components. The `<replace>` tag searches the inner HTML of the element that has as an ID the value of the `target` attribute for the `from` attribute value and replaces it with the `to` attribute value.
