@@ -4,9 +4,9 @@ Add modern UI features to HTML. **Still in alpha**
 
 ## How to use
 
-Just include the boostedhtml.js file with a script tag:
+Just include the boostedhtml.js file with a script tag  **in the head of your document**:
 
-    <script src="/boostedhtml.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/gh/andrealicheri/boosted-html@main/boostedhtml.js"></script>
 
 ## Getting started
 
