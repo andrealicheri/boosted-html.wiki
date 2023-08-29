@@ -24,4 +24,4 @@ E.G.: This code...
 
 boosted-html automatically imports [modern normalize](https://github.com/sindresorhus/modern-normalize) in the `<head>` of the document.
 
-**Note:** modern normalize will not apply to scoped elements
+**Note:** modern normalize will not apply to scoped elements, so to disable it when using a CSS framework you can just set a scoped style to the body
