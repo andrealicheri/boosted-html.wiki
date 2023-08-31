@@ -1,17 +1,29 @@
-One of the main boosted-html purposes is to bring a modern component system to basic html. To achieve this it uses two custom tags; the `<read>` tag and the `<replace>` tag.
+One of the main boosted-html purposes is to bring a modern component system to basic html. To achieve this it uses three custom tags and attributes.
 
-## The read tag
+## The function tag
 
-The read tag replaces its inner HTML with the one of the element that has as an ID the value of the `target` attribute.
+The `<function>` tag automatically doesn't display its inner HTML. It automatically applies to itself `display: none; visibility: hidden`
 
 E.G.: The following code...
 
-    <template id="test">Veeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeery loooooooooooooong teeeeeeeeeeeeeeeeeeeeext</template>
+    <function>Hello</function>
+
+...will render as:
+
+    <function style="display: none; visibility: hidden">Hello</function>
+
+## The read tag
+
+The `<read>` tag replaces its inner HTML with the one of the element that has as an ID the value of the `target` attribute.
+
+E.G.: The following code...
+
+    <function id="test">Veeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeery loooooooooooooong teeeeeeeeeeeeeeeeeeeeext</function>
     <read target="test"></read>
 
 ...will render as:
 
-    <template id="test">Veeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeery loooooooooooooong teeeeeeeeeeeeeeeeeeeeext</template>
+    <function id="test">Veeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeery loooooooooooooong teeeeeeeeeeeeeeeeeeeeext</function>
     <read target="test">Veeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeery loooooooooooooong teeeeeeeeeeeeeeeeeeeeext</read>
 
 
@@ -22,24 +34,24 @@ The HTML content of a read tag will be injected into the slot tags present in th
 
 E.G.: The following code ...
 
-    <template id="test">Hello, <slot></template>
+    <function id="test">Hello, <slot></function>
     <read target="test">Andrea</read>
 
-...will render:
+...will render as:
 
 
-    <template id="test">Hello, <slot></template>
+    <function id="test">Hello, <slot></function>
     <read target="test">Hello, Andrea</read>
 
 ### The component attribute
 
-For a modern and more syntetic syntax you can add to an element the "component" tag to interpret the tagname as an ID for a read target attribute. 
+For a modern and more syntetic syntax you can add to an element the `component` attribute to interpret the tagname as an ID for a read target attribute. 
 
 E.G.: The following code ...
 
     <test component />
 
-...will render:
+...will render as :
 
     <read target="test"></read>
 
@@ -60,7 +72,7 @@ This allows you to create your own templating system for whatever you want, for 
 
 E.G.: The following code ...
 
-    <template id="test">Hi, my name is $name</p>
+    <function id="test">Hi, my name is $name</function>
     <read target="test" id="test2"></read>
     <read target="test" id="test3"></read>  
     <replace target="test2" from="$name" to="Andrea"></replace>
@@ -69,6 +81,6 @@ E.G.: The following code ...
 
 ...will render as:
 
-    <template id="test">Hi, my name is $name</p>
+    <function id="test">Hi, my name is $name</function>
     <read target="test" id="test2">Hi, my name is Andrea</read>
     <read target="test" id="test3">Hi, my name is Marco</read>  
