@@ -10,6 +10,6 @@ We can include this template in a document by using:
 
 This will render:
 
-    <include url="/test.html"><template id="hello">Hi!</template></include>
+    <include url="/test.html"><function id="hello">Hi!</function></include>
 
 **Warning**: if the HTML is from a different origin, check that the server has the appropriate CORS policy
