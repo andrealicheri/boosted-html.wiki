@@ -2,7 +2,7 @@
 
 You might want to incapsulate different templates in a different html document, so that's when the `<include>` tags comes in. Let's say we have a document that has as path `/test.html` that contains:
 
-    <template id="hello">Hi!</template>
+    <function id="hello">Hi!</function>
 
 We can include this template in a document by using:
 
