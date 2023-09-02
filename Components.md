@@ -1,29 +1,17 @@
 One of the main boosted-html purposes is to bring a modern component system to basic html. To achieve this it uses three custom tags and attributes.
 
-## The function tag
-
-The `<function>` tag automatically doesn't display its inner HTML. It automatically applies to itself `display: none; visibility: hidden`
-
-E.G.: The following code...
-
-    <function>Hello</function>
-
-...will render as:
-
-    <function style="display: none; visibility: hidden">Hello</function>
-
 ## The read tag
 
 The `<read>` tag replaces its inner HTML with the one of the element that has as an ID the value of the `target` attribute.
 
 E.G.: The following code...
 
-    <function id="test">Veeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeery loooooooooooooong teeeeeeeeeeeeeeeeeeeeext</function>
+    <template id="test">Veeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeery loooooooooooooong teeeeeeeeeeeeeeeeeeeeext</template>
     <read target="test"></read>
 
 ...will render as:
 
-    <function id="test">Veeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeery loooooooooooooong teeeeeeeeeeeeeeeeeeeeext</function>
+    <template id="test">Veeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeery loooooooooooooong teeeeeeeeeeeeeeeeeeeeext</template>
     <read target="test">Veeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeery loooooooooooooong teeeeeeeeeeeeeeeeeeeeext</read>
 
 
@@ -34,13 +22,13 @@ The HTML content of a read tag will be injected into the slot tags present in th
 
 E.G.: The following code ...
 
-    <function id="test">Hello, <slot></function>
+    <template id="test">Hello, <slot></template>
     <read target="test">Andrea</read>
 
 ...will render as:
 
 
-    <function id="test">Hello, <slot></function>
+    <template id="test">Hello, <slot></template>
     <read target="test">Hello, Andrea</read>
 
 ### The component attribute
@@ -72,7 +60,7 @@ This allows you to create your own templating system for whatever you want, for 
 
 E.G.: The following code ...
 
-    <function id="test">Hi, my name is $name</function>
+    <template id="test">Hi, my name is $name</template>
     <read target="test" id="test2"></read>
     <read target="test" id="test3"></read>  
     <replace target="test2" from="$name" to="Andrea"></replace>
@@ -81,6 +69,6 @@ E.G.: The following code ...
 
 ...will render as:
 
-    <function id="test">Hi, my name is $name</function>
+    <template id="test">Hi, my name is $name</template>
     <read target="test" id="test2">Hi, my name is Andrea</read>
     <read target="test" id="test3">Hi, my name is Marco</read>  
