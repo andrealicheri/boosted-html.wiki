@@ -1,10 +1,10 @@
 ## Scoped styles
 
-If you want to make the CSS of a component relevant only to that component itself, you can use the `scoped` attribute.
+If you want to make the CSS of a component relevant only to that component itself, you can use the `scoped` attribute (or alternatevely, `data-scoped`)
 
 ### How does it work?
 
-When you use the `scoped` attribute, an `all:initial` rule is applied to the element to avoid outside interactions. To avoid that the component CSS conflicts with existing one, a random class is generated for the element and added as a prefix to all CSS blocks
+When you use the `scoped` attribute, the original element is nested within a randomly custom element, and as such is placed in the shadow DOM and isolated from the rest of the document. 
 
 E.G.: This code...
 
@@ -15,10 +15,12 @@ E.G.: This code...
 
 ...will render as:
 
-    <div scoped="" class="TRXf5vJ4VDbuxYODymAqdHn1mL7in5KzqQ0zU8pePoI3w2HUWfAiEr0lN42CCdPY" style="all:initial">
-        <p>Hello</p>
-        <style>.TRXf5vJ4VDbuxYODymAqdHn1mL7in5KzqQ0zU8pePoI3w2HUWfAiEr0lN42CCdPY p {color: green;}</style>
-    </div>
+    <scoped-fo3ktvlm9ze id="test">
+        <div scoped>
+            <p>Hello</p>
+            <style>p {color: green;}</style>
+        </div>
+    </scoped-fo3ktvlm9ze>
 
 ## Normalization
 
