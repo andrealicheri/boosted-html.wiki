@@ -15,8 +15,8 @@ E.G.: This code...
 
 ...will render as:
 
-    <scoped-fo3ktvlm9ze id="test">
-        <div scoped>
+    <scoped-fo3ktvlm9ze>
+        <div>
             <p>Hello</p>
             <style>p {color: green;}</style>
         </div>
