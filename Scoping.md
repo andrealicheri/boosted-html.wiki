@@ -1,5 +1,3 @@
-## Scoped styles
-
 If you want to make the CSS of a component relevant only to that component itself, you can use the `scoped` attribute (or alternatevely, `data-scoped`)
 
 ### How does it work?
@@ -21,9 +19,3 @@ E.G.: This code...
             <style>p {color: green;}</style>
         </div>
     </scoped-fo3ktvlm9ze>
-
-## Normalization
-
-boosted-html automatically imports [modern normalize](https://github.com/sindresorhus/modern-normalize) in the `<head>` of the document.
-
-**Note:** modern normalize will not apply to scoped elements, so to disable it when using a CSS framework you can just set a scoped style to the body
